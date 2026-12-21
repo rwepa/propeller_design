@@ -70,14 +70,14 @@ type(尋找答案)
 
 # RWEPA | shiny企業實務應用 第4集-shiny銷售儀表板
 # Shiny: https://rwepa.shinyapps.io/shinySalesDashboard/
-# YouTube: https://youtu.be/4GgZlf8heQk
+# 🌸YouTube: https://youtu.be/4GgZlf8heQk
 # Slide: https://rwepa.quarto.pub/r-shiny-04-sales-project/
 # Code: https://github.com/rwepa/business_analytics/tree/main/r-shiny-04-sales-project
 # 謝謝 ^_^ 訂閱、讚、開啟小鈴鐺
 
 # RWEPA | shiny企業實務應用 第6集-小明算命師(下) - 第1季完結篇
 # Ubuntu Shiny Server: https://shiny.rwepa.net/shiny-hr-teller/ 
-# YouTube: https://youtu.be/rrD6KV3eV-w
+# 🌸YouTube: https://youtu.be/rrD6KV3eV-w
 # Slide: https://rwepa.quarto.pub/r-shiny-06-hr-teller/
 # Code: https://github.com/rwepa/business_analytics/tree/main/r-shiny-06-hr-teller
 
@@ -98,7 +98,7 @@ type(尋找答案)
 # Demo：https://rwepa-sales-dashboard.streamlit.app/
 
 # RWEPA(小明) | PDF2MP3
-# YouTube【中文字幕】：https://youtu.be/bzek9ALgx8c
+# 🌸YouTube【中文字幕】：https://youtu.be/bzek9ALgx8c
 # Demo： https://rwepa-pdf2mp3.streamlit.app/
 # Link： https://rwepa.blogspot.com/2026/09/rwepa-pdf2mp3.html
 
