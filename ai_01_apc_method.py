@@ -1,13 +1,13 @@
 # file     : ai_01_apc_method.py
 # title    : 1.資料分析暨視覺化的心法
 # author   : Ming-Chang Lee
-# date     : 2023.12.28
+# date     : 2026.12.22
 # YouTube  : https://www.youtube.com/@alan9956
 # RWEPA    : http://rwepa.blogspot.tw/
 # GitHub   : https://github.com/rwepa
 # Email    : alan9956@gmail.com
 
-# 下載: https://github.com/rwepa/DataDemo/tree/master/propeller_design
+# 下載: https://github.com/rwepa/propeller_design
 
 # 大綱
 # 1.1 RWEPA 簡介
@@ -90,8 +90,17 @@ type(尋找答案)
 # https://public.tableau.com/app/profile/ming.chang.lee/vizzes
 
 # 登山路線視覺化分析平台 (Python + Streamlit)
-# YouTube：https://youtu.be/-_zghs2qrIg
-# 系統展示：https://rwepa-climb.streamlit.app/
+# 🌸YouTube：https://youtu.be/-_zghs2qrIg
+# Demo：https://rwepa-climb.streamlit.app/
+
+# 銷售儀表板2025
+# 🌸YouTube：https://youtu.be/QmvlYHspvns 
+# Demo：https://rwepa-sales-dashboard.streamlit.app/
+
+# RWEPA(小明) | PDF2MP3
+# YouTube【中文字幕】：https://youtu.be/bzek9ALgx8c
+# Demo： https://rwepa-pdf2mp3.streamlit.app/
+# Link： https://rwepa.blogspot.com/2026/09/rwepa-pdf2mp3.html
 
 # RWEPA錄製R教學-上集,下集
 # R入門資料分析與視覺化應用(7小時28分鐘)
@@ -109,10 +118,4 @@ type(尋找答案)
 
 # iPAS Python programming <免費教材>
 # https://github.com/rwepa/ipas_bda/blob/main/ipas-python-program.py  
-
-# RWEPA | 登山路線視覺化分析平台 (Python + Streamlit) 【中文字幕】
-# YouTube: https://youtu.be/-_zghs2qrIg 
-# Link: https://rwepa.blogspot.com/2023/08/visualization-climbing-routes-with.html 
-
-# 投影片: https://github.com/rwepa/DataDemo/tree/master/propeller_design 
 # end
